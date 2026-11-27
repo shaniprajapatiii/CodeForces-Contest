@@ -28,6 +28,16 @@ All solutions are implemented in **Java**, focusing on clear logic, optimal time
 <ul>
 	<li>
 		<details>
+			<summary><strong>271126</strong> <em>(27/11/2026)</em></summary>
+			<ul>
+				<li>PicnicOfTwo.java</li>
+				<li>GrapefruitJuice.java</li>
+				<li>FindingShapesOfClouds.java</li>
+			</ul>
+		</details>
+	</li>
+	<li>
+		<details>
 			<summary><strong>121126</strong> <em>(12/11/2026)</em></summary>
 			<ul>
 				<li>ThreePiles.java</li>
