@@ -7,17 +7,17 @@ public class GrapefruitJuice {
       while (t-- > 0) {
          int n = sc.nextInt();
          int k = sc.nextInt();
-         int p = sc.nextInt();
-         int[] a = new int[n];
-         int sum = 0;
+         long p = sc.nextLong();
+         long[] a = new long[n];
+         long sum = 0;
          for (int i = 0; i < n; i++) {
-            a[i] = sc.nextInt();
+            a[i] = sc.nextLong();
             sum += a[i];
          }
          Arrays.sort(a);
-         int ans = sum;
+         long ans = sum;
          for(int i = 0; i + k <= n; i += k) {
-            int tempSum = 0;
+            long tempSum = 0;
             for(int j = i; j < i + k; j++) {
                tempSum += a[j];
             }
